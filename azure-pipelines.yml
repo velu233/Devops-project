@@ -1,0 +1,12 @@
+trigger:
+- master
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- script: echo "Build Started"
+  displayName: Build Stage
+
+- script: echo "Testing Application"
+  displayName: Test Stage
